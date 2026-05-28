@@ -2,20 +2,19 @@ import 'package:flutter/material.dart';
 import 'package:islami/core/constants/colors.dart';
 
 class TextstylesApp {
-  static const TextStyle text23 = TextStyle(
-    fontSize: 23,
+  static const TextStyle text24 = TextStyle(
+    fontSize: 24,
     color: ColorApp.gold,
-    fontWeight: FontWeight.w600,
+    fontWeight: FontWeight.w700,
   );
   static const TextStyle text16 = TextStyle(
     color: ColorApp.gold,
     fontSize: 16,
     fontWeight: FontWeight.w600,
   );
-  static const TextStyle text19 = TextStyle(
-    height: 1.8,
+  static const TextStyle text20 = TextStyle(
     color: ColorApp.gold,
-    fontSize: 19,
-    fontWeight: FontWeight.w500,
+    fontSize: 20,
+    fontWeight: FontWeight.w600,
   );
 }

@@ -9,4 +9,13 @@ class AssetsPath {
   static const String glow = "assets/splash/gloww.png";
 
   ////////////////////////////ONBOARDING/////////////////////////
+  static const String introMosque = "assets/onboarding/Frame 3 (1).png";
+  static const String introQuran = "assets/onboarding/Frame 3 (2).png";
+  static const String introWelcome = "assets/onboarding/Frame 3.png";
+  static const String introRadio = "assets/onboarding/Frame 3 (4).png";
+  static const String introBearish = "assets/onboarding/Frame 3 (3).png";
+
+  //////////////////////////////COMON///////////////
+
+  static const String comonMosque = "assets/common/Group 31.png";
 }
