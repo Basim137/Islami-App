@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/image_paths.dart';
 
 class LeftSection extends StatelessWidget {
   const LeftSection({super.key});
@@ -7,9 +8,12 @@ class LeftSection extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        const Spacer(),
-        Image.asset('assets/Shape-07 1.png'),
-        const Spacer(flex: 3),
+        SizedBox(height: MediaQuery.of(context).size.height * 200 / 932),
+
+        Image.asset(
+          AssetsPath.leftShape,
+          width: MediaQuery.of(context).size.width * 87 / 430,
+        ),
       ],
     );
   }

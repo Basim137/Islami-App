@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:islami/core/constants/colors.dart';
-import 'package:islami/features/splash/first_splash_screen.dart';
-import 'package:islami/features/splash/widgets/page_select.dart';
+import 'package:islami/features/splash/splash_screen.dart';
+import 'package:islami/features/onboarding/onboarding_screen.dart';
+import 'package:islami/features/onboarding/widgets/page_select.dart';
 
 void main() {
   runApp(const IslamiApp());
@@ -15,7 +16,7 @@ class IslamiApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(scaffoldBackgroundColor: ColorApp.backgroundColorApp),
-      home: Experment(),
+      home: SplashScreen(),
     );
   }
 }

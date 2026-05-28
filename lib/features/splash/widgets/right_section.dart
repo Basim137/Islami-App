@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/image_paths.dart';
 
 class RightSection extends StatelessWidget {
   const RightSection({super.key});
@@ -9,10 +10,16 @@ class RightSection extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.end,
 
       children: [
-        Image.asset('assets/gloww.png'),
-        const Spacer(flex: 3),
-        Image.asset('assets/Shape-04 1.png'),
+        Image.asset(
+          AssetsPath.glow,
+          width: MediaQuery.of(context).size.width * 86 / 430,
+        ),
         const Spacer(),
+        Image.asset(
+          AssetsPath.rightShape,
+          width: MediaQuery.of(context).size.width * 101 / 430,
+        ),
+        SizedBox(height: MediaQuery.of(context).size.height * 112 / 932),
       ],
     );
   }
