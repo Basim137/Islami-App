@@ -18,4 +18,12 @@ class AssetsPath {
   //////////////////////////////COMON///////////////
 
   static const String comonMosque = "assets/common/Group 31.png";
+
+  /////////////////////////SEBHA/////////////////////////
+  static const String homeSebhaHead = "assets/Sebha/Group 37.png";
+
+  static const String homeSebhaBody = "assets/Sebha/SebhaBody.png";
+
+  static const String imageSebhaBack =
+      "assets/Sebha/taj-mahal-agra-india 1.png";
 }

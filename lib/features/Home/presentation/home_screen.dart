@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:islami/core/constants/textstyles.dart';
+import 'package:islami/features/Home/presentation/widgets/Sebha/sebha_page.dart';
 import 'package:islami/features/Home/presentation/widgets/custom_navigation_bar.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -11,9 +11,11 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   final ValueNotifier<int> val = ValueNotifier(2);
-
   @override
   Widget build(BuildContext context) {
-    return Scaffold(bottomNavigationBar: CustomNavigationBar(select: val));
+    return Scaffold(
+      body: SebhaPage(),
+      bottomNavigationBar: CustomNavigationBar(select: val),
+    );
   }
 }

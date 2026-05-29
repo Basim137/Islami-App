@@ -17,4 +17,9 @@ class TextstylesApp {
     fontSize: 20,
     fontWeight: FontWeight.w600,
   );
+  static const TextStyle text36 = TextStyle(
+    color: Colors.white,
+    fontSize: 36,
+    fontWeight: FontWeight.w700,
+  );
 }
