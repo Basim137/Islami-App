@@ -17,7 +17,7 @@ class IslamiApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(scaffoldBackgroundColor: ColorApp.backgroundColorApp),
-      home: IntroducationScreen(),
+      home: HomeScreen(),
     );
   }
 }

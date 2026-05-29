@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/textstyles.dart';
+import 'package:islami/features/Home/presentation/widgets/custom_navigation_bar.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -8,15 +10,10 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
+  final ValueNotifier<int> val = ValueNotifier(2);
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      bottomNavigationBar: BottomNavigationBar(
-        items: [
-          BottomNavigationBarItem(label: '', icon: Text('data')),
-          BottomNavigationBarItem(label: '', icon: Text('data')),
-        ],
-      ),
-    );
+    return Scaffold(bottomNavigationBar: CustomNavigationBar(select: val));
   }
 }
