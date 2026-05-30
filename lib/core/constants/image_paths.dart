@@ -37,4 +37,9 @@ class AssetsPath {
   static const String hadeathRightCorner = "assets/Hadeath/right_corner.png";
   static const String hadeathLeftCorner = "assets/Hadeath/left_corner.png";
   static const String hadeatMosque = "assets/Hadeath/Mosque-02 2.png";
+
+  /////////////////////////////SURA/////////////////////////
+  static const String suraMosque = "assets/sura/img_bottom_decoration.png";
+  static const String suraRightCorner = "assets/sura/img_right_corner.png";
+  static const String suraLeftCorner = "assets/sura/img_left_corner.png";
 }

@@ -29,6 +29,7 @@ class HadeathCard extends StatelessWidget {
               child: SingleChildScrollView(
                 padding: EdgeInsets.zero,
                 child: Text(
+                  textDirection: TextDirection.rtl,
                   textAlign: TextAlign.center,
                   hadithDetails,
                   style: TextstylesApp.text16SomeBlack,
