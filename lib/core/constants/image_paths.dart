@@ -26,4 +26,9 @@ class AssetsPath {
 
   static const String imageSebhaBack =
       "assets/Sebha/taj-mahal-agra-india 1.png";
+  //////////////////////QURAN//////////////////
+  static const String quranImageBack = "assets/Quran/taj-mahal-agra-india.png";
+  static const String quranNumSora =
+      "assets/Quran/arabic-art-svgrepo-com 1 (1).png";
+  static const String quranSoraCard = "assets/Quran/img_most_recent.png";
 }

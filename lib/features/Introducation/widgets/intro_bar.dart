@@ -28,7 +28,7 @@ class IntroBar extends StatelessWidget {
                         curve: Curves.linear,
                       );
                     },
-                    child: Text('Back', style: TextstylesApp.text16),
+                    child: Text('Back', style: TextstylesApp.text16Gold),
                   )
                 : SizedBox(width: 55),
             ListCurrentPageState(length: 5, current: current),
@@ -41,7 +41,7 @@ class IntroBar extends StatelessWidget {
               },
               child: Text(
                 (current.value != 4) ? 'Next' : 'Finish',
-                style: TextstylesApp.text16,
+                style: TextstylesApp.text16Gold,
               ),
             ),
           ],

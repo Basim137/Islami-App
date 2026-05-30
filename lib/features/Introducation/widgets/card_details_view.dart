@@ -24,13 +24,13 @@ class IntroCardDetailsView extends StatelessWidget {
           width: MediaQuery.of(context).size.width * 395 / 430,
         ),
         const Spacer(),
-        Text(info.title, style: TextstylesApp.text24),
+        Text(info.title, style: TextstylesApp.text24Gold),
         if (info.describation != null) const Spacer(),
         if (info.describation != null)
           Text(
             textAlign: TextAlign.center,
             info.describation!,
-            style: TextstylesApp.text20,
+            style: TextstylesApp.text20Gold,
           ),
         const Spacer(),
       ],
