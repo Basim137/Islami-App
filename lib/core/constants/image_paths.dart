@@ -31,4 +31,10 @@ class AssetsPath {
   static const String quranNumSora =
       "assets/Quran/arabic-art-svgrepo-com 1 (1).png";
   static const String quranSoraCard = "assets/Quran/img_most_recent.png";
+
+  /////////////HADEATH//////////////////////
+  static const String hadeathImageBack = "assets/Hadeath/hadith_bg.png";
+  static const String hadeathRightCorner = "assets/Hadeath/right_corner.png";
+  static const String hadeathLeftCorner = "assets/Hadeath/left_corner.png";
+  static const String hadeatMosque = "assets/Hadeath/Mosque-02 2.png";
 }

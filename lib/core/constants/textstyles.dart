@@ -18,6 +18,11 @@ class TextstylesApp {
     fontSize: 16,
     fontWeight: FontWeight.w600,
   );
+  static const TextStyle text16SomeBlack = TextStyle(
+    color: ColorApp.backgroundColorApp,
+    fontSize: 16,
+    fontWeight: FontWeight.bold,
+  );
   static const TextStyle text16White = TextStyle(
     color: Colors.white,
     fontSize: 16,
