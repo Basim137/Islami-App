@@ -29,7 +29,14 @@ class TextstylesApp {
     fontWeight: FontWeight.w600,
   );
   static const TextStyle text20Gold = TextStyle(
+    height: 2,
     color: ColorApp.gold,
+    fontSize: 20,
+    fontWeight: FontWeight.w600,
+  );
+  static const TextStyle text20SomeBlack = TextStyle(
+    height: 2,
+    color: ColorApp.backgroundColorApp,
     fontSize: 20,
     fontWeight: FontWeight.w600,
   );
