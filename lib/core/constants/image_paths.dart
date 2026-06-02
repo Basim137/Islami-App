@@ -42,4 +42,9 @@ class AssetsPath {
   static const String suraMosque = "assets/sura/img_bottom_decoration.png";
   static const String suraRightCorner = "assets/sura/img_right_corner.png";
   static const String suraLeftCorner = "assets/sura/img_left_corner.png";
+  //////////////////////////////////RADIO////////////
+  static const String radioBackImage = "assets/radio/radio_bg.png";
+  static const String radioSoundWave = "assets/radio/Mask group.png";
+
+  static const String radioMosque = "assets/radio/Mosque-02.png";
 }

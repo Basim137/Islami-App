@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:islami/features/Home/presentation/widgets/Hadeath/hadeath_page.dart';
-import 'package:islami/features/Home/presentation/widgets/Quran/quran_page.dart';
 import 'package:islami/features/Home/presentation/widgets/custom_navigation_bar.dart';
+import 'package:islami/features/Home/presentation/widgets/view_all_page.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -16,7 +15,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: QuranPage(),
+      body: ViewAllPages(select: val),
       bottomNavigationBar: CustomNavigationBar(select: val),
     );
   }

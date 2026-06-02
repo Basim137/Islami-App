@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:islami/core/constants/colors.dart';
 import 'package:islami/features/Home/presentation/home_screen.dart';
 import 'package:islami/features/Introducation/widgets/page_select.dart';
-import 'package:islami/features/details/presentation/sura_details_screen.dart';
 
 void main() {
   runApp(const IslamiApp());
@@ -16,7 +15,7 @@ class IslamiApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(scaffoldBackgroundColor: ColorApp.backgroundColorApp),
-      home: SuraDetailsScreen(),
+      home: HomeScreen(),
     );
   }
 }

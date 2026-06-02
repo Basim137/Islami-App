@@ -14,20 +14,20 @@ class PageBack extends StatelessWidget {
         image: DecorationImage(image: AssetImage(backImage), fit: BoxFit.fill),
       ),
       child: Container(
-        alignment: Alignment(0, 0),
-        decoration: BoxDecoration(
+        alignment: const Alignment(0, 0),
+        decoration: const BoxDecoration(
           gradient: LinearGradient(
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
             colors: [
-              const Color.fromARGB(180, 33, 33, 33),
+              Color.fromARGB(180, 33, 33, 33),
               ColorApp.backgroundColorApp,
             ],
           ),
         ),
         child: Column(
           children: [
-            HeaderPageSection(),
+            const HeaderPageSection(),
             Expanded(child: child ?? SizedBox()),
           ],
         ),
