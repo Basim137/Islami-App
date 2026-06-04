@@ -3,6 +3,7 @@ import 'package:islami/features/Home/presentation/widgets/Hadeath/hadeath_page.d
 import 'package:islami/features/Home/presentation/widgets/Quran/quran_page.dart';
 import 'package:islami/features/Home/presentation/widgets/Radio/radio_page.dart';
 import 'package:islami/features/Home/presentation/widgets/Sebha/sebha_page.dart';
+import 'package:islami/features/Home/presentation/widgets/Time/time_and_azkar_page.dart';
 
 class ViewAllPages extends StatefulWidget {
   final ValueNotifier<int> select;
@@ -25,7 +26,7 @@ class _ViewAllPagesState extends State<ViewAllPages> {
           const QuranPage(),
           const SebhaPage(),
           const HadeathPage(),
-          const RadioPage(),
+          const TimeAndAzkarPage(),
         ],
       ),
     );

@@ -47,4 +47,9 @@ class AssetsPath {
   static const String radioSoundWave = "assets/radio/Mask group.png";
 
   static const String radioMosque = "assets/radio/Mosque-02.png";
+
+  ///////////////////////////////Azkar///////////////////
+  static const String azkarBackImage = "assets/Time/more_bg.png";
+  static const String azkarEvening = "assets/Time/Illustration3.png";
+  static const String azkarMorning = "assets/Time/Illustration8.png";
 }
