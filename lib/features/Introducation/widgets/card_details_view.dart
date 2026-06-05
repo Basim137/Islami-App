@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:islami/core/constants/textstyles.dart';
-import 'package:islami/features/Introducation/intro_screen.dart';
+import 'package:islami/features/Introducation/intro_item_info.dart';
 
 class IntroCardDetailsView extends StatelessWidget {
-  final IntroItem info;
+  final IntroItemInfo info;
 
   const IntroCardDetailsView({super.key, required this.info});
 

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:islami/core/constants/textstyles.dart';
 import 'package:islami/features/Introducation/widgets/page_select_status.dart';
+import 'package:islami/features/splash/splash_screen.dart';
 
 class IntroBar extends StatelessWidget {
   final PageController pageViewController;
@@ -34,6 +35,10 @@ class IntroBar extends StatelessWidget {
             ListCurrentPageState(length: 5, current: current),
             TextButton(
               onPressed: () {
+                if (current.value == 4) {
+                  ////////////Navigation
+                }
+
                 pageViewController.nextPage(
                   duration: Duration(milliseconds: 500),
                   curve: Curves.linear,
