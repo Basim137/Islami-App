@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:islami/core/constants/image_paths.dart';
-
 import 'package:islami/features/splash/widgets/centre_section.dart';
 import 'package:islami/features/splash/widgets/left_section.dart';
 import 'package:islami/features/splash/widgets/right_section.dart';
@@ -14,6 +13,18 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen> {
   @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+
+    navigateToOnboarding();
+  }
+
+  void navigateToOnboarding() async {
+    await Future.delayed(Duration(seconds: 1), () {});
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Container(
@@ -25,7 +36,7 @@ class _SplashScreenState extends State<SplashScreen> {
         ),
 
         child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
 
           children: [LeftSection(), CentreSection(), RightSection()],
         ),

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:islami/core/constants/image_paths.dart';
+import 'package:islami/features/splash/widgets/animated_logo.dart';
 
 class CentreSection extends StatelessWidget {
   const CentreSection({super.key});
@@ -17,11 +17,7 @@ class CentreSection extends StatelessWidget {
             width: MediaQuery.of(context).size.width * 240 / 430,
           ),
 
-          SvgPicture.asset(
-            AssetsPath.islamiLogo,
-            width: MediaQuery.of(context).size.width * 170 / 430,
-          ),
-
+          AnimatedLogo(),
           Image.asset(
             AssetsPath.routeLogo,
             width: MediaQuery.of(context).size.width * 241 / 430,

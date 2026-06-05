@@ -19,10 +19,7 @@ class PageBack extends StatelessWidget {
           gradient: LinearGradient(
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
-            colors: [
-              Color.fromARGB(180, 33, 33, 33),
-              ColorApp.backgroundColorApp,
-            ],
+            colors: [Color.fromARGB(180, 33, 33, 33), ColorApp.someBlack],
           ),
         ),
         child: Column(

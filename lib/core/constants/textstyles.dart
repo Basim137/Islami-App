@@ -9,7 +9,7 @@ class TextstylesApp {
   );
   static const TextStyle text24SomeBlack = TextStyle(
     fontSize: 24,
-    color: ColorApp.backgroundColorApp,
+    color: ColorApp.someBlack,
     fontWeight: FontWeight.w700,
   );
 
@@ -19,7 +19,7 @@ class TextstylesApp {
     fontWeight: FontWeight.w600,
   );
   static const TextStyle text16SomeBlack = TextStyle(
-    color: ColorApp.backgroundColorApp,
+    color: ColorApp.someBlack,
     fontSize: 16,
     fontWeight: FontWeight.bold,
   );
@@ -36,7 +36,7 @@ class TextstylesApp {
   );
   static const TextStyle text20SomeBlack = TextStyle(
     height: 2,
-    color: ColorApp.backgroundColorApp,
+    color: ColorApp.someBlack,
     fontSize: 20,
     fontWeight: FontWeight.w600,
   );
@@ -51,7 +51,7 @@ class TextstylesApp {
     fontWeight: FontWeight.w700,
   );
   static const TextStyle text14SomeBlack = TextStyle(
-    color: ColorApp.backgroundColorApp,
+    color: ColorApp.someBlack,
     fontSize: 14,
     fontWeight: FontWeight.w700,
   );

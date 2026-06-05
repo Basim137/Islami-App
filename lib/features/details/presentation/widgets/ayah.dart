@@ -29,7 +29,7 @@ class Ayah extends StatelessWidget {
           margin: const EdgeInsets.symmetric(horizontal: 1.5, vertical: 1.5),
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(16),
-            color: isPressed ? ColorApp.gold : ColorApp.backgroundColorApp,
+            color: isPressed ? ColorApp.gold : ColorApp.someBlack,
           ),
           child: Text(
             textAlign: TextAlign.center,

@@ -22,7 +22,7 @@ class AzkarCard extends StatelessWidget {
         margin: EdgeInsets.all(2),
 
         decoration: BoxDecoration(
-          color: ColorApp.backgroundColorApp,
+          color: ColorApp.someBlack,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Column(
