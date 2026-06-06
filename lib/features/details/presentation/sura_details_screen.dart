@@ -1,27 +1,27 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/image_paths.dart';
 
 import 'package:islami/features/details/presentation/widgets/sura_app_bar.dart';
 import 'package:islami/features/details/presentation/widgets/sura_view.dart';
 
-class SuraDetailsScreen extends StatefulWidget {
-  const SuraDetailsScreen({super.key});
+class SuraDetailsScreen extends StatelessWidget {
+  final String suraName;
+  final String sura;
 
-  @override
-  State<SuraDetailsScreen> createState() => _SuraDetailsScreenState();
-}
+  const SuraDetailsScreen({
+    super.key,
+    required this.suraName,
+    required this.sura,
+  });
 
-class _SuraDetailsScreenState extends State<SuraDetailsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Column(
         children: [
           SuraAppBar(),
-          SuraDetails(
-            suraName: 'الفاتحه',
-            suraDetails:
-                '[1] بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ [2] الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ [3] الرَّحْمَنِ الرَّحِيمِ [4] مَالِكِ يَوْمِ الدِّينِ [5] إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ [6] اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ [7] صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّين',
-          ),
+          SuraDetails(suraName: suraName, suraDetails: sura),
+          Image.asset(AssetsPath.suraMosque),
         ],
       ),
     );

@@ -13,6 +13,9 @@ class SuraAppBar extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           GestureDetector(
+            onTap: () {
+              // Navigator.pop(context);
+            },
             child: Icon(Icons.arrow_back, color: ColorApp.gold, size: 24),
           ),
           Text('Al-Fatiha', style: TextstylesApp.text20Gold),

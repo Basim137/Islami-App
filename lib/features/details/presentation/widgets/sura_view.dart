@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:islami/core/constants/image_paths.dart';
 import 'package:islami/core/constants/textstyles.dart';
 import 'package:islami/features/details/presentation/widgets/sura_ayat_view.dart';
+import 'package:islami/features/details/presentation/widgets/sura_completed_view.dart';
 
 class SuraDetails extends StatelessWidget {
   final String suraName;
@@ -25,15 +26,18 @@ class SuraDetails extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Image.asset(AssetsPath.suraLeftCorner, width: 92),
-                    Image.asset(AssetsPath.suraRightCorner, width: 92),
+                    Image.asset(AssetsPath.suraLeftCorner, width: 86),
+                    Image.asset(AssetsPath.suraRightCorner, width: 86),
                   ],
                 ),
-                Text(suraName, style: TextstylesApp.text24Gold),
+                Text(
+                  suraName,
+                  style: TextstylesApp.text24Gold,
+                  textDirection: TextDirection.rtl,
+                ),
               ],
             ),
-            Expanded(child: SuraAyatView()),
-            Image.asset(AssetsPath.suraMosque),
+            Expanded(child: SuraCompletedView(sura: suraDetails)),
           ],
         ),
       ),

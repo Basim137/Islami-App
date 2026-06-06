@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:islami/core/constants/textstyles.dart';
 import 'package:islami/features/Introducation/widgets/page_select_status.dart';
-import 'package:islami/features/splash/splash_screen.dart';
 
 class IntroBar extends StatelessWidget {
   final PageController pageViewController;

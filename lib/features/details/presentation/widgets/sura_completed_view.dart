@@ -8,7 +8,7 @@ class SuraCompletedView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
-      padding: EdgeInsets.fromLTRB(10, 12, 10, 0),
+      padding: EdgeInsets.fromLTRB(8, 12, 8, 0),
       child: Text(
         textAlign: TextAlign.center,
         textDirection: TextDirection.rtl,

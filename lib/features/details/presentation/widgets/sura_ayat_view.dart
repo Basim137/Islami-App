@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:islami/features/details/presentation/widgets/ayah.dart';
 
 class SuraAyatView extends StatefulWidget {
-  const SuraAyatView({super.key});
+  final List<String> ayat;
+
+  const SuraAyatView({super.key, required this.ayat});
 
   @override
   State<SuraAyatView> createState() => _SuraAyatViewState();
@@ -14,7 +16,7 @@ class _SuraAyatViewState extends State<SuraAyatView> {
   @override
   Widget build(BuildContext context) {
     return ListView.builder(
-      itemCount: 10,
+      itemCount: widget.ayat.length,
       itemBuilder: (context, index) => Ayah(
         onPressed: () {
           setState(() {
@@ -22,8 +24,7 @@ class _SuraAyatViewState extends State<SuraAyatView> {
           });
         },
         isPressed: index == isTapped,
-        ayah:
-            '[7] صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّين',
+        ayah: widget.ayat[index],
       ),
     );
   }
