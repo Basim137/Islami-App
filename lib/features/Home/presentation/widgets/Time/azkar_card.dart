@@ -30,7 +30,7 @@ class AzkarCard extends StatelessWidget {
           children: [
             Image(
               image: AssetImage(image),
-              width: MediaQuery.of(context).size.width * 0.38,
+              width: MediaQuery.of(context).size.height * 0.15,
             ),
             const SizedBox(height: 6),
             Text(cardtitle, style: TextstylesApp.text20White),

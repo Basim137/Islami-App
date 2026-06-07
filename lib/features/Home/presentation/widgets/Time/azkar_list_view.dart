@@ -13,7 +13,8 @@ class AzkarListView extends StatefulWidget {
 class _AzkarListViewState extends State<AzkarListView> {
   @override
   Widget build(BuildContext context) {
-    return Expanded(
+    return SizedBox(
+      height: MediaQuery.of(context).size.height * 0.32,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [

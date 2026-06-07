@@ -8,16 +8,12 @@ class DayMH extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Expanded(
-      child: Align(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Text(dayMonth, style: TextstylesApp.text16White),
-            Text(year, style: TextstylesApp.text16White),
-          ],
-        ),
-      ),
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Text(dayMonth, style: TextstylesApp.text16White),
+        Text(year, style: TextstylesApp.text16White),
+      ],
     );
   }
 }

@@ -10,12 +10,11 @@ class PrayTimeDate extends StatelessWidget {
     return SizedBox(
       height: 95,
       child: Row(
-        //review here
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
         children: [
+          const SizedBox(width: 10),
           DayMH(dayMonth: '16 Jul,', year: '2024'),
           Expanded(
-            flex: 2,
             child: Align(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -28,6 +27,7 @@ class PrayTimeDate extends StatelessWidget {
           ),
 
           DayMH(dayMonth: '09 Muh,', year: '1446'),
+          const SizedBox(width: 10),
         ],
       ),
     );
