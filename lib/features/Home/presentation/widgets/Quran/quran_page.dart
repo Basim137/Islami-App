@@ -3,7 +3,7 @@ import 'package:islami/core/constants/image_paths.dart';
 
 import 'package:islami/features/Home/presentation/widgets/Quran/quran_body.dart';
 
-import 'package:islami/features/Home/presentation/widgets/Quran/suras_search_field.dart';
+import 'package:islami/features/Home/presentation/widgets/suras_search_field.dart';
 import 'package:islami/features/Home/presentation/widgets/page_back.dart';
 
 class QuranPage extends StatefulWidget {
@@ -20,7 +20,7 @@ class _QuranPageState extends State<QuranPage> {
       backImage: AssetsPath.quranImageBack,
       child: Column(
         children: [
-          SurasSearchField(),
+          SurasSearchField(hintText: 'Sura Name'),
           Expanded(child: QuranBody()),
         ],
       ),

@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:islami/core/constants/colors.dart';
 import 'package:islami/core/constants/textstyles.dart';
 
-class CustomTextButton extends StatelessWidget {
+class RadioTextButton extends StatelessWidget {
   final Function()? onTap;
   final bool isTapped;
   final String text;
-  const CustomTextButton({
+  const RadioTextButton({
     super.key,
     this.onTap,
     this.isTapped = false,

@@ -26,7 +26,7 @@ class _SebhaState extends State<Sebha> {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Image.asset(AssetsPath.homeSebhaHead, width: 120),
+        Image.asset(AssetsPath.homeSebhaHead, width: 100),
         GestureDetector(
           onTap: () {
             setState(() {
@@ -34,8 +34,8 @@ class _SebhaState extends State<Sebha> {
             });
           },
           child: Container(
-            width: 320,
-            height: 320,
+            width: 300,
+            height: 300,
             decoration: BoxDecoration(
               image: DecorationImage(
                 fit: BoxFit.fill,
@@ -45,7 +45,11 @@ class _SebhaState extends State<Sebha> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Text('سبحان الله', style: TextstylesApp.text36),
+                Text(
+                  'سبحان الله',
+                  style: TextstylesApp.text36,
+                  textDirection: TextDirection.rtl,
+                ),
                 Text(num.toString(), style: TextstylesApp.text36),
               ],
             ),

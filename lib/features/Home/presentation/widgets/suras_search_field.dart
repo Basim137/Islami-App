@@ -1,11 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:islami/core/constants/colors.dart';
 import 'package:islami/core/constants/textstyles.dart';
 
 class SurasSearchField extends StatelessWidget {
+  final String hintText;
+  final Widget? suffixIcon;
   final Function(String)? onChanged;
   final Function(String)? onSubmitted;
-  const SurasSearchField({super.key, this.onChanged, this.onSubmitted});
+  const SurasSearchField({
+    super.key,
+    this.onChanged,
+    this.onSubmitted,
+    required this.hintText,
+    this.suffixIcon,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -17,8 +26,12 @@ class SurasSearchField extends StatelessWidget {
         style: TextstylesApp.text16White,
         onChanged: onChanged,
         decoration: InputDecoration(
-          prefixIcon: Icon(Icons.book, color: ColorApp.gold),
-          hintText: 'Sura Name',
+          suffixIcon: suffixIcon,
+          prefixIcon: Icon(
+            FontAwesomeIcons.bookQuran.data,
+            color: ColorApp.gold,
+          ),
+          hintText: hintText,
 
           hintStyle: TextstylesApp.text16White,
           focusedBorder: border(),

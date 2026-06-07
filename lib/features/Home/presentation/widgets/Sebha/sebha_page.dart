@@ -17,6 +17,7 @@ class SebhaPage extends StatelessWidget {
             child: Text(
               'سَبِّحِ اسْمَ رَبِّكَ الأعلى',
               style: TextstylesApp.text36,
+              textDirection: TextDirection.rtl,
             ),
           ),
           const Spacer(),

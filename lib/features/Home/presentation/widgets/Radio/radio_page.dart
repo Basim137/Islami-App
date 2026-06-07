@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/colors.dart';
 import 'package:islami/core/constants/image_paths.dart';
-import 'package:islami/features/Home/presentation/widgets/Radio/custom_text_button.dart';
-import 'package:islami/features/Home/presentation/widgets/Radio/radio_item.dart';
+import 'package:islami/features/Home/presentation/widgets/suras_search_field.dart';
+import 'package:islami/features/Home/presentation/widgets/Radio/radio_list_view.dart';
+import 'package:islami/features/Home/presentation/widgets/Radio/radio_text_button.dart';
 import 'package:islami/features/Home/presentation/widgets/page_back.dart';
 
 class RadioPage extends StatefulWidget {
@@ -13,6 +15,7 @@ class RadioPage extends StatefulWidget {
 
 class _RadioPageState extends State<RadioPage> {
   bool leftOrRight = true;
+  bool numOrSura = true;
   @override
   Widget build(BuildContext context) {
     return PageBack(
@@ -23,12 +26,12 @@ class _RadioPageState extends State<RadioPage> {
             padding: EdgeInsets.symmetric(horizontal: 10),
             child: Row(
               children: [
-                CustomTextButton(
+                RadioTextButton(
                   text: 'Radio',
                   isTapped: leftOrRight,
                   onTap: changeButton,
                 ),
-                CustomTextButton(
+                RadioTextButton(
                   text: 'Reciters',
                   isTapped: !leftOrRight,
                   onTap: changeButton,
@@ -36,15 +39,28 @@ class _RadioPageState extends State<RadioPage> {
               ],
             ),
           ),
+          const SizedBox(height: 10),
 
           /////////////////////////////////////
-          Expanded(
-            child: ListView.builder(
-              itemCount: 10,
-              itemBuilder: (context, index) =>
-                  RadioItem(reciter: 'Ibrahim Al-Akdar', sound: ''),
-            ),
-          ),
+          !leftOrRight
+              ? SurasSearchField(
+                  hintText: numOrSura ? 'Sura Num' : 'Sura Name',
+                  suffixIcon: IconButton(
+                    onPressed: () {
+                      setState(() {
+                        numOrSura = !numOrSura;
+                      });
+                    },
+                    icon: Icon(
+                      Icons.swap_horiz_rounded,
+                      color: ColorApp.gold,
+                      size: 30,
+                    ),
+                  ),
+                )
+              : SizedBox(),
+
+          RadioListView(),
         ],
       ),
     );

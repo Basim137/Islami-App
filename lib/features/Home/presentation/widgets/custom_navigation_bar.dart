@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:islami/core/constants/colors.dart';
 import 'package:islami/features/Home/presentation/widgets/selected_icon.dart';
 
@@ -18,36 +19,41 @@ class CustomNavigationBar extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           children: [
             SelectedIconWAnimation(
+              iconName: 'quran',
               isSelected: select.value == 0,
-              icon: Icons.radio_rounded,
+              icon: FontAwesomeIcons.bookQuran.data,
               onPressed: () {
                 select.value = 0;
               },
             ),
             SelectedIconWAnimation(
+              iconName: 'Hadith',
               isSelected: select.value == 1,
-              icon: Icons.queue_play_next_rounded,
+              icon: FontAwesomeIcons.bookOpen.data,
               onPressed: () {
                 select.value = 1;
               },
             ),
             SelectedIconWAnimation(
+              iconName: 'Sebha',
               isSelected: select.value == 2,
-              icon: Icons.heart_broken,
+              icon: FontAwesomeIcons.handsPraying.data,
               onPressed: () {
                 select.value = 2;
               },
             ),
             SelectedIconWAnimation(
+              iconName: 'Radio',
               isSelected: select.value == 3,
-              icon: Icons.add,
+              icon: FontAwesomeIcons.radio.data,
               onPressed: () {
                 select.value = 3;
               },
             ),
             SelectedIconWAnimation(
+              iconName: 'Time',
               isSelected: select.value == 4,
-              icon: Icons.airline_seat_recline_extra_outlined,
+              icon: FontAwesomeIcons.squarePollVertical.data,
               onPressed: () {
                 select.value = 4;
               },

@@ -60,4 +60,9 @@ class TextstylesApp {
     fontSize: 14,
     fontWeight: FontWeight.bold,
   );
+  static const TextStyle text12W = TextStyle(
+    color: Colors.white,
+    fontSize: 12,
+    fontWeight: FontWeight.w600,
+  );
 }

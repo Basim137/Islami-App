@@ -22,10 +22,11 @@ class _ViewAllPagesState extends State<ViewAllPages> {
         index: widget.select.value,
 
         children: [
-          const RadioPage(),
           const QuranPage(),
-          const SebhaPage(),
           const HadeathPage(),
+          const SebhaPage(),
+          const RadioPage(),
+
           const TimeAndAzkarPage(),
         ],
       ),
