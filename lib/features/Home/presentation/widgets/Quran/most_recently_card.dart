@@ -25,7 +25,7 @@ class MostRecentlySuraCard extends StatelessWidget {
             children: [
               Text(sura.suraNameEng, style: TextstylesApp.text24SomeBlack),
               Text(sura.suraNameAr, style: TextstylesApp.text24SomeBlack),
-              Text('112 Verses', style: TextstylesApp.text14SomeBlack),
+              Text(sura.versesNum, style: TextstylesApp.text14SomeBlack),
             ],
           ),
           Image.asset(AssetsPath.quranSoraCard, width: 130),
@@ -38,6 +38,11 @@ class MostRecentlySuraCard extends StatelessWidget {
 class SuraCardInfo {
   final String suraNameAr;
   final String suraNameEng;
+  final String versesNum;
 
-  SuraCardInfo({required this.suraNameAr, required this.suraNameEng});
+  SuraCardInfo({
+    required this.suraNameAr,
+    required this.suraNameEng,
+    required this.versesNum,
+  });
 }

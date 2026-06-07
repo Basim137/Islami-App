@@ -19,7 +19,7 @@ class SurasSearchField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsetsGeometry.symmetric(horizontal: 12),
+      padding: EdgeInsetsGeometry.symmetric(horizontal: 12, vertical: 6),
       child: TextField(
         onSubmitted: onSubmitted,
         cursorColor: Colors.white,
