@@ -22,7 +22,7 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   void navigateToOnboarding() async {
-    await Future.delayed(Duration(milliseconds: 1700), () {
+    await Future.delayed(Duration(milliseconds: 2800), () {
       Navigator.pushReplacementNamed(context, AppRoutes.introducation);
     });
   }
