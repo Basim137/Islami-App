@@ -14,7 +14,7 @@ class SuraAppBar extends StatelessWidget {
         children: [
           GestureDetector(
             onTap: () {
-              // Navigator.pop(context);
+              Navigator.pop(context);
             },
             child: Icon(Icons.arrow_back, color: ColorApp.gold, size: 24),
           ),

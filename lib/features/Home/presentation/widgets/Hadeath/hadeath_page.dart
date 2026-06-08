@@ -18,6 +18,16 @@ class _HadeathPageState extends State<HadeathPage> {
   );
 
   @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      setState(() {});
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
     return PageBack(
       backImage: AssetsPath.hadeathImageBack,

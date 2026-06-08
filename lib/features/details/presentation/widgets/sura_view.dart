@@ -36,6 +36,7 @@ class SuraDetails extends StatelessWidget {
                 ),
               ],
             ),
+
             Expanded(child: SuraCompletedView(sura: suraDetails)),
           ],
         ),
