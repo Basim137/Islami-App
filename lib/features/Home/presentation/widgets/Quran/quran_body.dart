@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/app_routes.dart';
 import 'package:islami/core/constants/textstyles.dart';
 import 'package:islami/features/Home/presentation/widgets/Quran/most_recently_card.dart';
 import 'package:islami/features/Home/presentation/widgets/Quran/most_recently_listview.dart';
@@ -53,7 +54,12 @@ class QuranBody extends StatelessWidget {
             childCount: test.length,
             (context, i) => Padding(
               padding: EdgeInsets.fromLTRB(8, 0, 16, 0),
-              child: SurasListCard(sura: test[i]),
+              child: SurasListCard(
+                sura: test[i],
+                onPressed: () {
+                  Navigator.pushNamed(context, AppRoutes.suraView);
+                },
+              ),
             ),
           ),
         ),

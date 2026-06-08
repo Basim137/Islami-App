@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:islami/core/constants/image_paths.dart';
 import 'package:islami/core/constants/textstyles.dart';
-import 'package:islami/features/details/presentation/widgets/sura_ayat_view.dart';
 import 'package:islami/features/details/presentation/widgets/sura_completed_view.dart';
 
 class SuraDetails extends StatelessWidget {

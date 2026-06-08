@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/app_routes.dart';
 import 'package:islami/features/Home/presentation/widgets/Quran/most_recently_card.dart';
 
 class MostRecentlyListView extends StatelessWidget {
@@ -16,7 +17,12 @@ class MostRecentlyListView extends StatelessWidget {
           scrollDirection: Axis.horizontal,
           itemCount: suras.length,
 
-          itemBuilder: (context, i) => MostRecentlySuraCard(sura: suras[i]),
+          itemBuilder: (context, i) => MostRecentlySuraCard(
+            sura: suras[i],
+            onPressed: () {
+              Navigator.pushNamed(context, AppRoutes.suraView);
+            },
+          ),
         ),
       ),
     );

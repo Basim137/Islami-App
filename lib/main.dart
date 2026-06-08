@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:islami/core/constants/colors.dart';
-import 'package:islami/features/Home/presentation/home_screen.dart';
-import 'package:islami/features/details/presentation/sura_details_screen.dart';
+import 'package:islami/core/routes/app_routes_find.dart';
 
 void main() {
   runApp(const IslamiApp());
@@ -13,18 +12,9 @@ class IslamiApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      onGenerateRoute: AppRoutesFind.getRoute,
       debugShowCheckedModeBanner: false,
       theme: ThemeData(scaffoldBackgroundColor: ColorApp.someBlack),
-      home: HomeScreen(),
     );
   }
 }
-/*
-
- SuraDetailsScreen(
-        suraName: 'الفاتحه',
-        sura:
-            '[1] بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ [2] الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ [3] الرَّحْمَنِ الرَّحِيمِ [4] مَالِكِ يَوْمِ الدِّينِ [5] إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ [6] اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ [7] صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّين',
-      ),
-
- */

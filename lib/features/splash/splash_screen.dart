@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/app_routes.dart';
 import 'package:islami/core/constants/image_paths.dart';
 import 'package:islami/features/splash/widgets/centre_section.dart';
 import 'package:islami/features/splash/widgets/left_section.dart';
@@ -21,7 +22,9 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   void navigateToOnboarding() async {
-    await Future.delayed(Duration(seconds: 1), () {});
+    await Future.delayed(Duration(milliseconds: 1700), () {
+      Navigator.pushReplacementNamed(context, AppRoutes.introducation);
+    });
   }
 
   @override

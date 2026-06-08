@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:islami/core/constants/app_routes.dart';
 import 'package:islami/core/constants/textstyles.dart';
 import 'package:islami/features/Introducation/widgets/page_select_status.dart';
 
@@ -35,7 +36,7 @@ class IntroBar extends StatelessWidget {
             TextButton(
               onPressed: () {
                 if (current.value == 4) {
-                  ////////////Navigation
+                  Navigator.pushReplacementNamed(context, AppRoutes.home);
                 }
 
                 pageViewController.nextPage(
