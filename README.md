@@ -1,3 +1,5 @@
+# Islami-App
+For reading and hearing Quran
 # islami
 
 A new Flutter project.
